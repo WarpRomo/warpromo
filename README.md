@@ -1,3 +1,3 @@
-I'm Ritik Jalisatgi, a software engineer interested in AI and the systems it runs on.
+I'm Ritik Jalisatgi. I'm interested in agentic systems, ML computing, compilers, and the software and hardware AI runs on.
 
 [Website](https://ritikj.com) · [LinkedIn](https://www.linkedin.com/in/ritik-jalisatgi) · [ritik@ucla.edu](mailto:ritik@ucla.edu)
